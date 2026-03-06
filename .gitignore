@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.venv/
+venv/
+env/
+
+# Backend virtualenv used in your project
+backend/chords/
+backend/__pycache__/
+
+# Node / Vite
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Tauri / Rust build output
+frontend/src-tauri/target/
+
+# Logs
+*.log
+llm_server.log
+backend.log
+
+# Editors
+.vscode/
+.idea/
+
+# Optional local env files
+.env
+.env.*
+
